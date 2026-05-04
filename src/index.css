@@ -1,0 +1,37 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;900&family=Playfair+Display:ital,wght@0,900;1,900&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-cfa-red: #E31837;
+  --color-cfa-offwhite: #F9F9F7;
+  --color-cfa-warm-black: #2E2E2E;
+  
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Playfair Display", serif;
+}
+
+@layer base {
+  body {
+    @apply bg-cfa-offwhite text-cfa-warm-black font-sans;
+  }
+
+  h1, h2, h3, h4 {
+    @apply font-bold tracking-tight;
+  }
+}
+
+.glass-nav {
+  @apply bg-white/80 backdrop-blur-md border-b border-gray-200;
+}
+
+.btn-primary {
+  @apply bg-cfa-red text-white px-6 py-3 rounded-full font-bold transition-all hover:bg-cfa-red/90 hover:scale-105 active:scale-95 shadow-lg shadow-cfa-red/20;
+}
+
+.btn-secondary {
+  @apply border-2 border-cfa-red text-cfa-red px-6 py-3 rounded-full font-bold transition-all hover:bg-cfa-red hover:text-white hover:scale-105 active:scale-95 shadow-sm;
+}
+
+.menu-card {
+  @apply bg-white rounded-2xl p-6 shadow-xl shadow-black/5 transition-all hover:-translate-y-2 hover:shadow-black/10 border border-gray-100;
+}
